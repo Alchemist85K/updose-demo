@@ -1,0 +1,10 @@
+{
+  "name": "updose-demo",
+  "author": "Alchemist85K",
+  "version": "0.1.0",
+  "targets": [
+    "claude"
+  ],
+  "tags": [],
+  "description": "React + TypeScript boilerplate for AI coding tools"
+}
